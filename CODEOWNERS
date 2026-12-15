@@ -31,8 +31,8 @@
 /compose/horizon/        @Sitecore/horizon
 /k8s/horizon/            @Sitecore/horizon
 
-/compose/chub/           @Sitecore/connectors
-/k8s/chub/               @Sitecore/connectors
+/compose/chub/           @Sitecore/connectors @Sitecore/xm-onprem @Sitecore/xm
+/k8s/chub/               @Sitecore/connectors @Sitecore/xm-onprem @Sitecore/xm
 
 /compose/def/            @Sitecore/connectors
 /k8s/def/                @Sitecore/connectors
