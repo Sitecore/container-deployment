@@ -4,7 +4,7 @@ kind: Kustomization
 images:
 - name: mssql
   newName: mcr.microsoft.com/mssql/server
-  newTag: 2025-RTM-ubuntu-22.04
+  newTag: 2025-latest
 - name: redis
   newName: redis
   newTag: 4.0.14-alpine
